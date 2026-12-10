@@ -18,7 +18,7 @@ npm run check          # type-check
 
 ```sh
 npm run build
-node --env-file=.env build   # http://localhost:3000
+node --env-file=.env server.js   # http://localhost:3000 (www.* redirects to the bare domain)
 ```
 
 ### Environment variables

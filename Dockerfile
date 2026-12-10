@@ -19,7 +19,8 @@ ENV NODE_ENV=production
 
 COPY --from=build /app/package.json ./
 COPY --from=build /app/build ./build
+COPY --from=build /app/server.js ./
 
 USER node
 EXPOSE 3000
-CMD ["node", "build"]
+CMD ["node", "server.js"]
