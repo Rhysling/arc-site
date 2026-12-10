@@ -6,6 +6,9 @@ export const variables = defineEnvVars({
 	TURNSTILE_SITE_KEY: {
 		public: true,
 		static: true,
+		// The production site key is public, so it is safe to commit. Override it in .env
+		// with Cloudflare's test key (1x00000000000000000000AA) for local development.
+		schema: (value) => value || '0x4AAAAAAGpjca5VjmeKLc5w',
 		description: 'Cloudflare Turnstile site key (public). Inlined at build time.'
 	},
 	TURNSTILE_SECRET_KEY: {

@@ -27,7 +27,7 @@ Defined in `src/env.ts`.
 
 | Variable               | Notes                                                                   |
 | ---------------------- | ----------------------------------------------------------------------- |
-| `TURNSTILE_SITE_KEY`   | Public. Needed at **build** time (inlined into the page).               |
+| `TURNSTILE_SITE_KEY`   | Public, inlined at build time. Defaults to the production key.          |
 | `TURNSTILE_SECRET_KEY` | Secret. Required to accept contact form submissions.                    |
 | `MAILGUN_API_KEY`      | Secret. Required to send email (in dev, mail is logged if unset).       |
 | `MAILGUN_DOMAIN`       | Default `american-research-capital.net`.                                |
