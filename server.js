@@ -12,10 +12,18 @@ const CANONICAL_HOST = process.env.CANONICAL_HOST || 'american-research-capital.
 const host = process.env.HOST || '0.0.0.0';
 const port = Number(process.env.PORT || 3000);
 
+// Hostnames that 301-redirect to the canonical host (path and query preserved).
+const REDIRECT_HOSTS = new Set([
+	`www.${CANONICAL_HOST}`,
+	'americanresearchcapital.com',
+	'www.americanresearchcapital.com'
+]);
+
 const server = http.createServer((req, res) => {
-	// www.american-research-capital.com/... -> https://american-research-capital.com/...
+	// e.g. www.american-research-capital.com/... or americanresearchcapital.com/...
+	//   -> https://american-research-capital.com/...
 	const requestHost = (req.headers.host || '').toLowerCase().split(':')[0];
-	if (requestHost === `www.${CANONICAL_HOST}`) {
+	if (REDIRECT_HOSTS.has(requestHost)) {
 		res.writeHead(301, { location: `https://${CANONICAL_HOST}${req.url || '/'}` });
 		res.end();
 		return;

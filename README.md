@@ -18,7 +18,7 @@ npm run check          # type-check
 
 ```sh
 npm run build
-node --env-file=.env server.js   # http://localhost:3000 (www.* redirects to the bare domain)
+node --env-file=.env server.js   # http://localhost:3000 (www.* and americanresearchcapital.com redirect to the canonical domain)
 ```
 
 ### Environment variables
