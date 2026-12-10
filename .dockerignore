@@ -1,0 +1,14 @@
+# Never send local env files to the build: .env holds Turnstile *test* keys,
+# which would otherwise be inlined into the production bundle.
+.env
+.env.*
+
+node_modules
+build
+.svelte-kit
+.git
+.vscode
+fly.toml
+Dockerfile
+.dockerignore
+*.md
