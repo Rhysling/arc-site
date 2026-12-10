@@ -49,7 +49,7 @@
     {/each}
   </div>
 {:else}
-  <nav class="container navbar" role="navigation" aria-label="main navigation">
+  <nav class="container navbar" aria-label="main navigation">
     <div class="navbar-brand">
       <a
         href="/"
@@ -61,7 +61,6 @@
       </a>
 
       <button
-        role="button"
         class="navbar-burger burger"
         class:is-active={isActive}
         aria-label="menu"

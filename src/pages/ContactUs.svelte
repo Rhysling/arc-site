@@ -168,12 +168,13 @@
 
         <!-- Form start-->
         <div class="field">
-          <label class="label">
+          <label for="your-name" class="label">
             Name
             <span class="is-size-7 has-text-danger" title="Required">(*)</span>
           </label>
           <div class="control has-icons-right">
             <input
+							id="your-name"
               class="input"
               class:is-info={isValidName === null}
               class:is-success={isValidName === true}
@@ -199,12 +200,13 @@
         </div>
 
         <div class="field">
-          <label class="label">
+          <label for="email" class="label">
             Email
             <span class="is-size-7 has-text-danger" title="Required">(*)</span>
           </label>
           <div class="control has-icons-left has-icons-right">
             <input
+							id="email"
               class="input"
               class:is-info={isValidEmail === null}
               class:is-success={isValidEmail === true}
@@ -233,12 +235,13 @@
         </div>
 
         <div class="field">
-          <label class="label">
+          <label for="your-company" class="label">
             Company / Organization
             <span class="is-size-7 has-text-danger" title="Required">(*)</span>
           </label>
           <div class="control has-icons-right">
             <input
+							id="your-company"
               class="input"
               class:is-info={isValidCompany === null}
               class:is-success={isValidCompany === true}
@@ -266,9 +269,10 @@
         </div>
 
         <div class="field">
-          <label class="label">Phone Number</label>
+          <label for="phone" class="label">Phone Number</label>
           <div class="control">
             <input
+							id="phone"
               class="input is-info"
               type="text"
               bind:value={msg.phone}
@@ -277,9 +281,10 @@
         </div>
 
         <div class="field">
-          <label class="label">Message</label>
+          <label for="message" class="label">Message</label>
           <div class="control">
             <textarea
+							id="message"
               class="textarea is-info"
               bind:value={msg.message}
               placeholder="How can we help you?" />

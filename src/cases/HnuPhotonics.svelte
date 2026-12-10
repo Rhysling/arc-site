@@ -103,19 +103,22 @@
 <p>
   <a
     href="https://www.hawaiinewsnow.com/2020/05/12/maui-company-manufacturing-ventilators-now-getting-orders-around-world/"
-    target="_blank">
+    target="_blank"
+		rel="noreferrer">
     Hawaii News Now (5/11/2020)
   </a>
   <br />
   <a
     href="https://www.mauinews.com/news/local-news/2020/05/some-made-on-maui-ventilators-are-ready-for-maui-memorial/"
-    target="_blank">
+    target="_blank"
+		rel="noreferrer">
     The Maui News (5/7/2020)
   </a>
   <br />
   <a
     href="https://www.hawaiipublicradio.org/post/local-business-adapting-changes-covid-19"
-    target="_blank">
+    target="_blank"
+		rel="noreferrer">
     Hawaii Public Radio (4/10/2020)
   </a>
 </p>

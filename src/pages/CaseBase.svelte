@@ -31,7 +31,7 @@
 
     <div class="box main-content is-clearfix">
       {#if $currentRoute.siteUrl}
-        <a href={$currentRoute.siteUrl} target="_blank">
+        <a href={$currentRoute.siteUrl} target="_blank" rel="noreferrer">
           <img src={$currentRoute.logoPath} alt="" class="logo" />
         </a>
       {:else}
