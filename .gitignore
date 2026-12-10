@@ -1,9 +1,22 @@
-/node_modules/
-/public/build/
-/public-busted/
+node_modules
 
+# Output
+/.svelte-kit
+/build
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
 tools/
 secrets/
-ts-validation.txt
-
-.DS_Store
